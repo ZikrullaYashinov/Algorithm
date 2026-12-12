@@ -1,33 +1,18 @@
 package contests.kep.revo2026.qualification1.p1;
 
-import java.io.*;
-import java.util.*;
+import java.util.Scanner;
 
 public class Main {
 
-    static StringTokenizer st;
-    static BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
-    static PrintWriter pw = new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)));
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
 
-    public static void main(String[] args) throws IOException {
-        st = new StringTokenizer("");
+        int b = in.nextInt();
+        int w = in.nextInt();
 
-        int n = nextInt();
-        int q = nextInt();
-
-        pw.println(n + q);
-
-        pw.close();
-    }
-
-    static int nextInt() throws IOException {
-        return Integer.parseInt(next());
-    }
-
-    static String next() throws IOException {
-        if (st == null || !st.hasMoreTokens())
-            st = new StringTokenizer(in.readLine());
-        return st.nextToken();
+        if (w <= b)
+            System.out.println(0);
+        else
+            System.out.println(w - b);
     }
 }
-
